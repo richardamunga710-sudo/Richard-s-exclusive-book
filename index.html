@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Richard's Exclusive Book Store</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">
+            <span class="logo-icon">R</span>
+            <div>
+                <h1>RICHARD'S EXCLUSIVE</h1>
+                <p>BOOK STORE</p>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#categories">Categories</a>
+            <a href="#books">Our Books</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#books" class="cart-link">
+            🛒 Cart (<span id="cart-count">0</span>)
+        </a>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <p class="welcome">WELCOME TO RICHARD'S EXCLUSIVE BOOK STORE</p>
+
+            <h2>Knowledge Is The Key To A Brighter Future.</h2>
+
+            <p>
+                Discover quality educational books for learners,
+                teachers and schools at affordable prices.
+            </p>
+
+            <a href="#books" class="main-button">
+                EXPLORE OUR BOOKS
+            </a>
+        </div>
+
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="section" id="categories">
+
+        <h2>Our Book Categories</h2>
+
+        <p class="subtitle">
+            Find the right learning materials for your success.
+        </p>
+
+        <div class="category-container">
+
+            <div class="category-card">
+                <span>📚</span>
+                <h3>Kiswahili</h3>
+                <p>Revision and learning materials</p>
+            </div>
+
+            <div class="category-card">
+                <span>📖</span>
+                <h3>English</h3>
+                <p>Language and literature books</p>
+            </div>
+
+            <div class="category-card">
+                <span>📐</span>
+                <h3>Mathematics</h3>
+                <p>Mathematics learning guides</p>
+            </div>
+
+            <div class="category-card">
+                <span>🌍</span>
+                <h3>Geography</h3>
+                <p>Geography textbooks and notes</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- BOOKS -->
+    <section class="section books-section" id="books">
+
+        <h2>Featured Educational Books</h2>
+
+        <p class="subtitle">
+            Quality books to support teaching and learning.
+        </p>
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search for a book..."
+        >
+
+        <div class="book-container" id="book-container">
+
+            <div class="book-card" data-name="Kiswahili Revision Guide">
+                <div class="book-cover">KISWAHILI</div>
+                <h3>Kiswahili Revision Guide</h3>
+                <p class="price">KSh 500</p>
+                <button onclick="addToCart('Kiswahili Revision Guide', 500)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="book-card" data-name="English Language Guide">
+                <div class="book-cover">ENGLISH</div>
+                <h3>English Language Guide</h3>
+                <p class="price">KSh 600</p>
+                <button onclick="addToCart('English Language Guide', 600)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="book-card" data-name="Mathematics Guide">
+                <div class="book-cover">MATHS</div>
+                <h3>Mathematics Guide</h3>
+                <p class="price">KSh 700</p>
+                <button onclick="addToCart('Mathematics Guide', 700)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="book-card" data-name="Geography Notes">
+                <div class="book-cover">GEOGRAPHY</div>
+                <h3>Geography Notes</h3>
+                <p class="price">KSh 550</p>
+                <button onclick="addToCart('Geography Notes', 550)">
+                    Add to Cart
+                </button>
+            </div>
+
+        </div>
+
+        <p id="no-results" hidden>No books found.</p>
+
+        <div class="cart-summary">
+            <h3>Your Shopping Cart</h3>
+            <div id="cart-items">Your cart is empty.</div>
+            <h3>Total: KSh <span id="cart-total">0</span></h3>
+
+            <button class="order-button" onclick="orderOnWhatsApp()">
+                ORDER THROUGH WHATSAPP
+            </button>
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section" id="contact">
+
+        <h2>Contact Richard's Exclusive Book Store</h2>
+
+        <p>Quality educational books at affordable prices.</p>
+
+        <p>📞 Call or WhatsApp: 07XXXXXXXX</p>
+
+        <p>📍 Serving schools, teachers and learners across Kenya.</p>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>RICHARD'S EXCLUSIVE BOOK STORE</h3>
+
+        <p>Your Partner in Knowledge and Education.</p>
+
+        <p>
+            &copy; 2027 Richard's Exclusive Book Store.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
